@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "655363469765",
+    "project_id": "focusquest-4dc04",
+    "storage_bucket": "focusquest-4dc04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655363469765:android:4af09330ca46578cbc5bac",
+        "android_client_info": {
+          "package_name": "com.example.focusquest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDop98MHujwwqCITddYr5czWMfNSOTBNhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655363469765:android:e2beb9e4376cdfa2bc5bac",
+        "android_client_info": {
+          "package_name": "com.focusquest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDop98MHujwwqCITddYr5czWMfNSOTBNhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
